@@ -1,0 +1,38 @@
+bar:
+  location: top
+  height: 26
+  background: 00000000
+  foreground: ffffffff
+
+  left: []
+
+  center:
+    - clock:
+        content:
+          - string:
+              text: "{date}  {time}"
+              foreground: ffffffff
+        date-format: "%a %b %d"
+        time-format: "%I:%M %p"
+
+  right:
+    - network:
+        content:
+          map:
+            default:
+              string:
+                text: "Wired"
+            conditions:
+              state == disconnected:
+                string:
+                  text: "Offline"
+              state == connected:
+                string:
+                  text: "WiFi {ssid}"
+
+    - battery:
+        name: BAT0
+        content:
+          - string:
+              text: "Bat {capacity}%"
+
