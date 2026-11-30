@@ -1,4 +1,4 @@
-// Waybar config 
+// wayber :)
 {
     "layer": "top",
     "position": "top",
@@ -6,9 +6,8 @@
     "spacing": 8,
     "margin-top": 6,
     "margin-left": 8,
-    "margin-right": 8,
-
-    // Shown on both of your monitors.
+    "margin-right": 
+//shit
     "output": ["eDP-1", "HDMI-A-1"],
 
     "modules-left": ["niri/workspaces", "niri/window"],
