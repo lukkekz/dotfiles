@@ -1,6 +1,6 @@
 #!/bin/sh
 
-WALL=~"/.config/river/preview .webp"
+WALL=~/".config/river/preview .webp"
 
 map()   { riverctl map normal "$@"; }
 run()   { map "$1" "$2" spawn "$3"; }
