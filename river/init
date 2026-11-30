@@ -1,16 +1,15 @@
 #!/bin/sh
-# river-classic init, converted from mango/minimal.conf + mango/binds.conf
 
-WALL="$HOME/.config/river/preview .webp"
+WALL=~"/.config/river/preview .webp"
 
 map()   { riverctl map normal "$@"; }
 run()   { map "$1" "$2" spawn "$3"; }
 
-### Monitors (needs wlr-randr). HDMI left, laptop right
+# screens
 wlr-randr --output HDMI-A-1 --mode 1920x1080 --pos 0,0 &
 wlr-randr --output eDP-1 --mode 1920x1080 --pos 1920,0 &
 
-### Look
+# look bullshitz
 riverctl background-color 0x000000
 riverctl border-width 2
 riverctl border-color-unfocused 0x222222
@@ -18,7 +17,7 @@ riverctl border-color-focused 0x888888
 riverctl border-color-urgent 0xff1744
 riverctl rule-add -app-id '*' ssd
 
-### Apps
+# appz
 run Super Return kitty
 run Super D fuzzel
 run Super V 'cliphist list | fuzzel --dmenu | cliphist decode | wl-copy'
@@ -30,43 +29,37 @@ run Super+Shift D 'flatpak run com.discordapp.Discord'
 run Super+Shift F 'flatpak run com.spotify.Client'
 run Super X nautilus
 
-### Session (loginctl suspend works with elogind)
+# session bullshitz
 map Super+Shift Q close
 map Super+Shift E exit
 run Super+Control L 'swaylock -f'
 run Super+Control S 'swaylock -f && loginctl suspend'
 
-### Focus and swap
+# blah blah blah useless bullshitz
 for pair in H:left J:down K:up L:right Left:left Down:down Up:up Right:right; do
     key=${pair%:*}; dir=${pair#*:}
     map Super "$key" focus-view "$dir"
     map Super+Shift "$key" swap "$dir"
 done
 
-### Tags 1-9
+# tag shitz
 for i in 1 2 3 4 5 6 7 8 9; do
     mask=$((1 << (i - 1)))
     map Super "$i" set-focused-tags $mask
     map Super+Shift "$i" set-view-tags $mask
 done
 
-### Window state
+# shitz
 map Super F toggle-fullscreen
 map Super+Control F toggle-fullscreen
 map Super Space toggle-float
-
-### Layout (R grows the main area, Shift+R shrinks, Tab flips orientation)
 map Super R send-layout-cmd rivertile "main-ratio +0.05"
 map Super+Shift R send-layout-cmd rivertile "main-ratio -0.05"
 map Super Tab send-layout-cmd rivertile "main-location-cycle left,top"
-
-### Monitors
 map Super+Shift Comma focus-output left
 map Super+Shift Period focus-output right
 map Super+Alt Comma send-to-output left
 map Super+Alt Period send-to-output right
-
-### Media and brightness
 run None XF86AudioMute 'wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle'
 run None XF86AudioMicMute 'wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle'
 riverctl map -repeat normal None XF86AudioRaiseVolume spawn 'wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 3%+'
@@ -79,21 +72,15 @@ run None XF86AudioPrev 'playerctl previous'
 run None XF86AudioNext 'playerctl next'
 run None XF86AudioStop 'playerctl stop'
 
-### Screenshots
+# more super bullshit
 run None Print 'grim -g "$(slurp)" - | wl-copy'
 run Control Print 'grim - | wl-copy'
 run Alt Print 'grim -g "$(slurp -w 0)" - | wl-copy'
-
-### Mouse
 riverctl map-pointer normal Super BTN_LEFT move-view
 riverctl map-pointer normal Super BTN_RIGHT resize-view
-
-### Autostart
 mako &
 swaybg -i "$WALL" -m fill &
 wl-paste --watch cliphist store &
 waybar &
-
-### Tiling (view padding 2 + outer 2 = 4px gaps)
 riverctl default-layout rivertile
 rivertile -view-padding 2 -outer-padding 2 -main-ratio 0.5 &
