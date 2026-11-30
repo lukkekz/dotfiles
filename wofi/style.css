@@ -1,0 +1,14 @@
+window {
+    background-color: #000000 ;
+    color: #ffffff;
+}
+
+#entry {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+#entry:selected {
+    background-color: #888888:
+    color:#ffffff:
+}
