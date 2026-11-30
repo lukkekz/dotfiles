@@ -1,5 +1,5 @@
 #!/bin/sh
-
+# river config yambar ediiton
 WALL=~/".config/river/preview .webp"
 
 map()   { riverctl map normal "$@"; }
