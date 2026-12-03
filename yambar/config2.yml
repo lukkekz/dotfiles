@@ -1,0 +1,22 @@
+bar:
+  location: bottom
+  height: 26
+  background: 00000000
+  foreground: ffffffff
+
+  left:
+    - battery:
+        name: BAT0
+        content:
+          - string:
+              text: "Battery {capacity}%"
+  center: []
+
+  right:
+    - clock:
+        content:
+          - string:
+              text: "{date}  {time}"
+              foreground: ffffffff
+        date-format: "%a %b %d"
+        time-format: "%I:%M %p"
