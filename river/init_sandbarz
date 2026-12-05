@@ -1,0 +1,73 @@
+#!/bin/sh
+
+export XDG_CURRENT_DESKTOP=river
+dbus-update-activation-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
+
+map()   { riverctl map normal "$@"; }
+run()   { map "$1" "$2" spawn "$3"; }
+
+# screens
+wlr-randr --output HDMI-A-1 --mode 1920x1080 --pos 0,0 &
+wlr-randr --output eDP-1 --mode 1920x1080 --pos 1920,0 &
+
+# look bullshitz
+riverctl background-color 0x000000
+riverctl border-width 2
+riverctl border-color-unfocused 0x222222
+riverctl border-color-focused 0x888888
+riverctl border-color-urgent 0xff1744
+riverctl rule-add -app-id '*' ssd
+
+# appz
+run Super Return foot
+run Super D fuzzel
+run Super V 'cliphist list | fuzzel --dmenu | cliphist decode | wl-copy'
+run Super N 'makoctl restore'
+run Super T brave-origin
+run Super+Shift S 'flatpak run com.valvesoftware.Steam'
+run Super+Shift D 'flatpak run com.discordapp.Discord'
+run Super+Shift F 'flatpak run com.spotify.Client'
+run Super X nautilus
+
+# session bullshitz
+map Super+Shift Q close
+map Super+Shift E exit
+run Super+Control L 'swaylock -f'
+run Super+Control S 'swaylock -f && systemctl sleep'
+
+# blah blah blah useless bullshitz
+for pair in H:left J:down K:up L:right Left:left Down:down Up:up Right:right; do
+    key=${pair%:*}; dir=${pair#*:}
+    map Super "$key" focus-view "$dir"
+    map Super+Shift "$key" swap "$dir"
+done
+
+# tag shitz
+for i in 1 2 3 4 5 6 7 8 9; do
+    mask=$((1 << (i - 1)))
+    map Super "$i" set-focused-tags $mask
+    map Super+Shift "$i" set-view-tags $mask
+done
+
+# shitz
+map Super F toggle-fullscreen
+map Super+Control F toggle-fullscreen
+map Super Space toggle-float
+map Super R send-layout-cmd rivertile "main-ratio +0.05"
+map Super+Shift R send-layout-cmd rivertile "main-ratio -0.05"
+map Super Tab send-layout-cmd rivertile "main-location-cycle left,top"
+map Super+Shift Comma focus-output left
+map Super+Shift Period focus-output right
+map Super+Alt Comma send-to-output left
+map Super+Alt Period send-to-output right
+
+# more super bullshit
+run Control Print 'grim - | wl-copy'
+run Alt Print 'grim -g "$(slurp -w 0)" - | wl-copy'
+riverctl map-pointer normal Super BTN_LEFT move-view
+riverctl map-pointer normal Super BTN_RIGHT resize-view
+mako &
+wl-paste --watch cliphist store &
+~/.config/river/bar.sh &
+riverctl default-layout rivertile
+rivertile -view-padding 2 -outer-padding 2 -main-ratio 0.5 &
