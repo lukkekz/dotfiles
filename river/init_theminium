@@ -17,11 +17,6 @@ riverctl border-color-urgent 0xff1744
 riverctl rule-add -app-id '*' ssd
 run Super Return foot
 run Super D fuzzel
-run Super T brave-origin
-run Super+Shift S 'flatpak run com.valvesoftware.Steam'
-run Super+Shift D 'flatpak run com.discordapp.Discord'
-run Super+Shift F 'flatpak run com.spotify.Client'
-run Super X nautilus
 map Super+Shift Q close
 map Super+Shift E exit
 for pair in H:left J:down K:up L:right Left:left Down:down Up:up Right:right; do
