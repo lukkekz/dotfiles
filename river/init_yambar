@@ -25,7 +25,7 @@ run Super M 'kitty -e top'
 run Super N 'makoctl restore'
 run Super T brave-origin
 run Super+Shift S 'flatpak run com.valvesoftware.Steam'
-run Super+Shift D 'flatpak run com.discordapp.Discord'
+run Super+Shift D 'discord'
 run Super+Shift F 'flatpak run com.spotify.Client'
 run Super X nautilus
 
