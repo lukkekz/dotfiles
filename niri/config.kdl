@@ -14,7 +14,7 @@ output "eDP-1" {
 
 output "HDMI-A-1" {
     mode "1920x1080"
-    position x=1920 y=0
+    position x=-1920 y=0
 }
 
 prefer-no-csd
@@ -121,7 +121,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
     Mod+T { spawn "brave-origin"; }
     Mod+Shift+S { spawn "flatpak" "run" "com.valvesoftware.Steam"; }
-    Mod+Shift+D { spawn "flatpak" "run" "com.discordapp.Discord"; }
+    Mod+Shift+D { spawn "discord"; }
     Mod+Shift+F { spawn "flatpak" "run" "com.spotify.Client"; }
     Mod+X { spawn "nautilus"; }
     Mod+H { focus-column-left; }
@@ -194,3 +194,6 @@ binds {
 }
 
 include "noctalia.kdl"
+
+// Managed by the Noctalia cursor plugin - edits here are overwritten.
+include "cursor.kdl"
