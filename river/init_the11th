@@ -17,7 +17,7 @@ riverctl rule-add -app-id '*' ssd
 riverctl input 'pointer-*' disable-while-typing disabled
 run Super Return foot
 run Super D fuzzel
-run Super P 'doas poweroff'
+run Super P 'doas shutdown -h now'
 run Super+Shift S 'flatpak run com.valvesoftware.Steam'
 run Super+Shift D 'flatpak run com.discordapp.Discord'
 run Super+Shift F 'flatpak run com.spotify.Client'
