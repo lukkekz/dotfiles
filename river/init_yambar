@@ -1,6 +1,6 @@
 #!/bin/sh
 # river config yambar ediiton
-WALL=~/"[walpaper image path"
+WALL=~/"[walpaper image path]"
 
 map()   { riverctl map normal "$@"; }
 run()   { map "$1" "$2" spawn "$3"; }
