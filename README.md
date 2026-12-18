@@ -1,17 +1,28 @@
 dotfiles go file file :)
 
 
-change stuff that is like [item] to what the placeholder says
+Change stuff that is like '[item]' to what the placeholder says
 
 
-example: 
+EXAMPLE: 
 
 
-change "[walpaper image path]" to something such as
+Change '[walpaper image path]' to something such as
 ~/home/user/Pictures/walpaper.png
 
 
-the sandbar bar.sh and samd.patch are in the sandbar folder 
+The Sandbar 'bar.sh' and 'samd.patch' are in the 'sandbar' folder 
 
 
-and also its the river-classic wm bc the project split
+
+Distro:          	      Package name:
+Arch/Archlinux based      mangowm, niri, sway, waybar, sandbar-git, foot, kitty, fuzzel, wofi, fastfetch, limine, swaylock, river-classic
+Alpine/Alpine based       mangowm, niri, sway, waybar, yambar, sandbar, foot, kitty, fuzzel, wofi, fastfetch, limine, swaylock, river-classic
+Fedora/Fedora based       mango, niri, sway, waybar, yambar, kitty, fuzzel, wofi, swaylock, river-classic
+Gentoo/Gentoo based       mangowm, niri, sway, waybar, yambar, foot, fuzzel, wofi, fastfetch, limine, swaylock, river
+Void/Voidlinux based      niri, sway, waybar, yambar, foot, swaylock, river-classic
+Nix/Nix based             mango, mangowc, niri, sway, waybar, yambar, sandbar, foot, river-classic
+GNU Guix                  mangowm, niri, sway    
+T2 SDE                    niri, sway, waybar, swaylock, river-classic
+*Note Sandbar needs to be compiled from source with the 'samd.patch'
+
