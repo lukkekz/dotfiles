@@ -25,7 +25,7 @@ Fedora/Fedora based.......mango, niri, sway, waybar, yambar, kitty, fuzzel, wofi
 
 Gentoo/Gentoo based.......mangowm, niri, sway, waybar, yambar, foot, fuzzel, wofi, fastfetch, limine, swaylock, river
 
-Void/Voidlinux based......niri, sway, waybar, yambar, foot, swaylock, river-classic, fastfetch, fuzzel, kitty
+Void/Voidlinux based......niri, sway, waybar, yambar, foot, swaylock, river-classic, fastfetch, fuzzel, kitty, limine
 
 Nix/Nix based.............mango, mangowc, niri, sway, waybar, yambar, sandbar, foot, river-classic
 
@@ -34,4 +34,5 @@ GNU Guix..................mangowm, niri, sway
 T2 SDE....................niri, sway, waybar, swaylock, river-classic
 
 *Note Sandbar needs to be compiled from source with the 'samd.patch'
+I honestly give up this repo may die
 
