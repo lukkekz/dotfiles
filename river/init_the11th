@@ -1,4 +1,4 @@
-!/bin/sh
+#!/bin/sh
 
 export XDG_CURRENT_DESKTOP=river
 dbus-update-activation-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
