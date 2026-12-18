@@ -31,6 +31,12 @@ for pair in H:left J:down K:up L:right Left:left Down:down Up:up Right:right; do
     map Super+Shift "$key" swap "$dir"
 done
 
+for i in 1 2 3 4 5 6 7 8 9; do
+    mask=$((1 << (i - 1)))
+    map Super "$i" set-focused-tags $mask
+    map Super+Shift "$i" set-view-tags $mask
+done
+
 riverctl default-layout rivertile
 rivertile -view-padding 2 -outer-padding 2 -main-ratio 0.5 &
 pipewire & #this uses symlinks to launch wireplumber and pipewire-pulse aswell
