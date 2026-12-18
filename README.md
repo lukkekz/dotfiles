@@ -34,5 +34,4 @@ GNU Guix..................mangowm, niri, sway
 T2 SDE....................niri, sway, waybar, swaylock, river-classic
 
 *Note Sandbar needs to be compiled from source with the 'samd.patch'
-I honestly give up this repo may die
 
