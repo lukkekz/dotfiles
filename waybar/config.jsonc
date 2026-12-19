@@ -1,4 +1,6 @@
 // wayber :)
+//https://github.com/lukkekz/dotfiles
+//waybar config.jsonc
 {
     "layer": "top",
     "position": "top",
