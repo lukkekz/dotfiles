@@ -1,5 +1,8 @@
 #!/bin/sh
 
+#https://github.com/lukkekz/dotfiles
+#init
+
 WALL=~/"[walpaper image path]"
 
 map()   { riverctl map normal "$@"; }
