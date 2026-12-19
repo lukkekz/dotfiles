@@ -1,4 +1,8 @@
 #!/bin/sh
+
+#https://github.com/lukkekz/dotfiles
+#init_yambar
+
 # river config yambar ediiton
 WALL=~/"[walpaper image path]"
 
