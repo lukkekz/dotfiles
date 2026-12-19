@@ -8,9 +8,9 @@ window {
     color: #ffffff;
 }
 
-#entry:selected {
+#entry;selected {
     background-color: #888888:
     color:#ffffff:
 }
 /* https://github.com/lukkekz/dotfiles
-   wofi style.css /*
+   wofi style.css */
