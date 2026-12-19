@@ -1,6 +1,6 @@
 // niri config
 //https://github.com/lukkekz/dotfiles
-//config.kdl
+//config.kdl needs noctalia window manager shell
 input {
     keyboard {
         xkb {
