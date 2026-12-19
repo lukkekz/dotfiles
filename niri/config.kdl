@@ -1,4 +1,6 @@
 // niri config
+//https://github.com/lukkekz/dotfiles
+//config.kdl
 input {
     keyboard {
         xkb {
