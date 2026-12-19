@@ -1,6 +1,9 @@
 /* Waybar theme config
    Save as ~/.config/waybar/style.css */
 
+/* https://github.com/lukkekz/dotfiles
+   waybar style.css /*
+
 * {
     font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", monospace;
     font-size: 13px;
