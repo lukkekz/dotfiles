@@ -1,5 +1,8 @@
 #!/bin/sh
 
+#https://github.com/lukkekz/dotfiles
+#init_yambar3
+
 map()   { riverctl map normal "$@"; }
 run()   { map "$1" "$2" spawn "$3"; }
 
