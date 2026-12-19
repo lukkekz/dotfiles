@@ -1,5 +1,8 @@
 #!/bin/sh
 
+#https://github.com/lukkekz/dotfiles
+#init_theminium
+
 export XDG_CURRENT_DESKTOP=river
 dbus-update-activation-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
 
