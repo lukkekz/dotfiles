@@ -1,5 +1,7 @@
 dotfiles go file file :)
 
+these are multi use config files with loads of choices to pick 
+
 Change stuff that is like '[item]' to what the placeholder says
 
 EXAMPLE:
