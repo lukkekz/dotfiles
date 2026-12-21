@@ -43,5 +43,5 @@ riverctl default-layout rivertile
 rivertile -view-padding 2 -outer-padding 2 -main-ratio 0.5 &
 pipewire &
 mako &
-swaybg -i ~/Downloads/040.png -m fill &
+swaybg -i [walpaper image path] -m fill &
 yambar &
