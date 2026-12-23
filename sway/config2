@@ -40,5 +40,5 @@ bindsym $mod+9 workspace number 9
 
 exec mako 
 exec yambar
-exec swaybg -i [walpaper image path -m fill
+exec swaybg -i [walpaper image path] -m fill
 exec_always autotiling
