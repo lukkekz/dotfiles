@@ -1,0 +1,44 @@
+set $mod Mod4
+
+#https://github.com/lukkekz/dotfiles
+#sway config2
+
+output * bg #000000 solid_color
+default_border pixel 4
+default_floating_border pixel 4
+gaps inner 4
+gaps outer 2
+client.focused #888888 #888888 #000000 #888888 #888888
+client.unfocused #222222 #222222 #888888 #222222 #222222
+client.urgent #ff1744 #ff1744 #ffffff #ff1744 #ff1744
+
+input type:touchpad {
+    dwt disabled
+    tap enabled
+}
+
+bindsym $mod+Return exec foot
+bindsym $mod+d exec fuzzel
+bindsym $mod+p exec doas poweroff
+bindsym $mod+Shift+s exec flatpak run com.valvesoftware.Steam
+bindsym $mod+Shift+d exec flatpak run com.discordapp.Discord
+bindsym $mod+Shift+f exec flatpak run com.spotify.Client
+bindsym $mod+Shift+c exec firefox 
+bindsym $mod+Shift+x exec foot -e yazi
+bindsym $mod+Shift+v exec foot -e nmtui
+bindsym $mod+Shift+q kill
+bindsym $mod+Shift+e exit
+bindsym $mod+1 workspace number 1
+bindsym $mod+2 workspace number 2 
+bindsym $mod+3 workspace number 3
+bindsym $mod+4 workspace number 4
+bindsym $mod+5 workspace number 5 
+bindsym $mod+6 workspace number 6
+bindsym $mod+7 workspace number 7
+bindsym $mod+8 workspace number 8
+bindsym $mod+9 workspace number 9
+
+exec mako 
+exec yambar
+exec swaybg -i [walpaper image path -m fill
+exec_always autotiling
