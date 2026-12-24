@@ -1,0 +1,10 @@
+#https://github.com/lukkekz/dotfiles
+#config
+
+[color]
+gradient = 1
+gradient_color_1 = '#d64f5d'
+gradient_color_2 = '#d45c92'
+gradient_color_3 = '#db7ebf'
+gradient_color_4 = '#ab76e4'
+gradient_color_5 = '#f786f3'
