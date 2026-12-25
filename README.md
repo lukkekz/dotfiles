@@ -1,5 +1,7 @@
 dotfiles go file file :)
 
+since the MangoWM team changed some stuff some of the mango configs may be broken
+
 these are multi use config files with loads of choices to pick 
 
 Change stuff that is like '[item]' to what the placeholder says
