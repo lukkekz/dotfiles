@@ -1,0 +1,12 @@
+#https://github.com/lukkekz/dotfiles
+#cava config2
+
+
+[color]
+gradient = 1
+gradient_color_1 = '#444444'
+gradient_color_2 = '#666666'
+gradient_color_3 = '#888888'
+gradient_color_4 = '#aaaaaa'
+gradient_color_5 = '#cccccc'
+gradient_color_6 = '#ffffff'
