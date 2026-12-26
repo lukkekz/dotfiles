@@ -1,0 +1,33 @@
+#https://github.com/lukkekz/dotfiles
+#config3.yml
+
+bar:
+  location: bottom
+  height: 28
+  spacing: 0
+  margin: 14
+  background: 000000aa
+  foreground: e0e0e0ff
+  font: JetBrainsMono Nerd Font:pixelsize=14
+
+  border:
+    width: 2
+    color: e0e0e0ff
+    left-margin: 6
+    right-margin: 6
+    bottom-margin: 8
+
+  left:
+    - battery:
+        name: BAT0
+        content:
+          - string:
+              text: "Battery {capacity}%"
+
+  right:
+    - clock:
+        content:
+          - string:
+              text: "{date}  {time}"
+        date-format: "%a %b %d"
+        time-format: "%I:%M %p"
